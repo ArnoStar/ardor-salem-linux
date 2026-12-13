@@ -1,0 +1,3 @@
+# ARDOR GAMING Salem keyboard (Telink 320f:5055): let the logged-in seat user
+# open its hidraw nodes, so it can be configured without root.
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="320f", ATTRS{idProduct}=="5055", TAG+="uaccess"
